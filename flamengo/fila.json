@@ -2,29 +2,38 @@
  "conta": "flamengoemalta",
  "fila": [
   {
+   "id": "23nov",
+   "tema": "23 de novembro",
+   "publicar_em": "2026-12-30T19:00:35-03:00",
+   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-23nov/23nov.mp4",
+   "legenda": "23 de novembro não é um dia comum para o flamenguista. 🔴⚫\n\n1981: Zico faz dois no Cobreloa e vem a primeira Libertadores.\n2019: Gabigol faz dois no River, aos 43 e aos 46 do segundo tempo.\n\n38 anos de diferença. A mesma data no calendário.\n\nCoincidência ou destino? Onde você estava em 2019? 👇\nAmanhã tem a história da placa que quase custou o hexa.\n\n📷 Wikimedia Commons, imagens editadas: Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Taça: Humates1996 (CC BY-SA 4.0); Torcida: Ivan Hernández (CC BY 2.0); Maracanã: Rodrigo S. Camargo (domínio público).\nVídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #Libertadores #Zico #Gabigol",
+   "status": "publicado",
+   "media_id": "18083406341450383"
+  },
+  {
+   "id": "quiz",
+   "tema": "Raiz ou Nutella?",
+   "publicar_em": "2027-01-01T09:43:09-03:00",
+   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-quiz/quiz.mp4",
+   "legenda": "3 perguntas. 3 segundos cada. Sem pesquisar! ⏱️\n\n0 acertos: Nutella\n1 ou 2: promessa da base\n3: raiz de verdade 🔴⚫\n\nComenta a sua nota com sinceridade 👇\nE desafia aquele amigo que diz saber tudo do Mengão.\n\n📷 Wikimedia Commons, imagens editadas: Maracanã: Rodrigo S. Camargo (domínio público); Torcida: Ivan Hernández (CC BY 2.0); Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Taça: Humates1996 (CC BY-SA 4.0). Vídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #QuizFlamengo #NaçãoRubroNegra",
+   "status": "publicado",
+   "media_id": "17983232049077292"
+  },
+  {
    "id": "28horas",
    "tema": "28 horas",
-   "publicar_em": "2027-01-01T09:06:00-03:00",
+   "publicar_em": "2027-01-01T12:06:00-03:00",
    "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-28horas/28horas.mp4",
    "legenda": "28 horas entre uma decisão e outro jogo. 🔴⚫\n\nA agenda do Mengão em janeiro:\n04/01 · Reapresentação no Ninho\n14/01 · Flamengo x Boavista, 21h30, Mangueirão\n17/01 · Portuguesa x Flamengo, 18h, Arena da Amazônia\n20/01 · Americano x Flamengo, Cariacica (horário a confirmar)\n24/01 · Flamengo x Palmeiras, 16h, Supercopa Rei, Brasília\n25/01 · Madureira, pelo Carioca (a confirmar, pode mudar)\n\nTitulares ou garotos do Ninho? Comenta aqui 👇\nManda para aquele amigo que não perde um jogo.\n\n📷 Wikimedia Commons, imagens editadas: Torcida: Ivan Hernández (CC BY 2.0); Maracanã: Rodrigo S. Camargo (domínio público).\n\n#Flamengo #SupercopaRei #Mengão",
    "status": "pendente",
    "media_id": ""
   },
   {
-   "id": "23nov",
-   "tema": "23 de novembro",
-   "publicar_em": "2027-01-01T12:06:00-03:00",
-   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-23nov/23nov.mp4",
-   "legenda": "23 de novembro não é um dia comum para o flamenguista. 🔴⚫\n\n1981: Zico faz dois no Cobreloa e vem a primeira Libertadores.\n2019: Gabigol faz dois no River, aos 43 e aos 46 do segundo tempo.\n\n38 anos de diferença. A mesma data no calendário.\n\nCoincidência ou destino? Onde você estava em 2019? 👇\nAmanhã tem a história da placa que quase custou o hexa.\n\n📷 Wikimedia Commons, imagens editadas: Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Taça: Humates1996 (CC BY-SA 4.0); Torcida: Ivan Hernández (CC BY 2.0); Maracanã: Rodrigo S. Camargo (domínio público).\nVídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #Libertadores #Zico #Gabigol",
-   "status": "pendente",
-   "media_id": ""
-  },
-  {
-   "id": "quiz",
-   "tema": "Raiz ou Nutella?",
+   "id": "placa",
+   "tema": "A placa subiu",
    "publicar_em": "2027-01-01T15:06:00-03:00",
-   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-quiz/quiz.mp4",
-   "legenda": "3 perguntas. 3 segundos cada. Sem pesquisar! ⏱️\n\n0 acertos: Nutella\n1 ou 2: promessa da base\n3: raiz de verdade 🔴⚫\n\nComenta a sua nota com sinceridade 👇\nE desafia aquele amigo que diz saber tudo do Mengão.\n\n📷 Wikimedia Commons, imagens editadas: Maracanã: Rodrigo S. Camargo (domínio público); Torcida: Ivan Hernández (CC BY 2.0); Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Taça: Humates1996 (CC BY-SA 4.0). Vídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #QuizFlamengo #NaçãoRubroNegra",
+   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-placa/placa.mp4",
+   "legenda": "A placa já tinha subido. O Pet ia sair. 😮\n\n06/12/2009, Maracanã, 1 a 1 com o Grêmio. O próprio Angelim contou depois que pediu para deixarem o Pet bater o escanteio.\n\nPet cobrou, Angelim fez, e acabaram 17 anos de espera pelo Brasileirão.\n\nQuem é o herói do hexa: Pet ou Angelim? 👇\nManda para quem estava no Maracanã nesse dia.\n\n📷 Wikimedia Commons, imagens editadas: Torcida: Ivan Hernández (CC BY 2.0); Maracanã: Rodrigo S. Camargo (domínio público).\n\n#Flamengo #Hexa2009 #Petkovic #Angelim",
    "status": "pendente",
    "media_id": ""
   },
@@ -47,29 +56,20 @@
    "media_id": ""
   },
   {
-   "id": "tresTacas",
-   "tema": "3 taças em 21 dias",
-   "publicar_em": "2027-01-02T12:06:00-03:00",
-   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-trestacas/tresTacas.mp4",
-   "legenda": "21 dias. 3 taças. 1981. 🏆🏆🏆\n\n23/11: Libertadores, 2 a 0 no Cobreloa\n06/12: Carioca, 2 a 1 no Vasco\n13/12: Mundial, 3 a 0 no Liverpool\n\nAlgum time de hoje faria isso? 👇\nManda para quem viu o Zico jogar.\n\n📷 Wikimedia Commons, imagens editadas: Taça: Humates1996 (CC BY-SA 4.0); Maracanã: Rodrigo S. Camargo (domínio público); Torcida: Ivan Hernández (CC BY 2.0). Vídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #Zico #Mundial1981",
-   "status": "pendente",
-   "media_id": ""
-  },
-  {
-   "id": "placa",
-   "tema": "A placa subiu",
-   "publicar_em": "2027-01-02T18:06:00-03:00",
-   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-placa/placa.mp4",
-   "legenda": "A placa já tinha subido. O Pet ia sair. 😮\n\n06/12/2009, Maracanã, 1 a 1 com o Grêmio. O próprio Angelim contou depois que pediu para deixarem o Pet bater o escanteio.\n\nPet cobrou, Angelim fez, e acabaram 17 anos de espera pelo Brasileirão.\n\nQuem é o herói do hexa: Pet ou Angelim? 👇\nManda para quem estava no Maracanã nesse dia.\n\n📷 Wikimedia Commons, imagens editadas: Torcida: Ivan Hernández (CC BY 2.0); Maracanã: Rodrigo S. Camargo (domínio público).\n\n#Flamengo #Hexa2009 #Petkovic #Angelim",
-   "status": "pendente",
-   "media_id": ""
-  },
-  {
    "id": "coracao",
    "tema": "O coração do flamenguista",
-   "publicar_em": "2027-01-03T12:06:00-03:00",
+   "publicar_em": "2027-01-02T12:06:00-03:00",
    "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-coracao/coracao.mp4",
    "legenda": "Exame feito em 23/11/2019. O aparelho pediu demissão. 🫀\n\nDiagnóstico: flamenguista.\nCura: não tem.\nInteresse em cura: zero.\n\nO que você prometeu naquela final e nunca cumpriu? 👇\nMarca o amigo que quase não sobreviveu.\n\n(Humor: batimentos fictícios)\n\n📷 Wikimedia Commons, imagens editadas: Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Torcida: Ivan Hernández (CC BY 2.0); Vídeo: Ron Lach / Pexels.\nVídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #HumorRubroNegro #Libertadores2019",
+   "status": "pendente",
+   "media_id": ""
+  },
+  {
+   "id": "tresTacas",
+   "tema": "3 taças em 21 dias",
+   "publicar_em": "2027-01-02T18:06:00-03:00",
+   "video_url": "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-trestacas/tresTacas.mp4",
+   "legenda": "21 dias. 3 taças. 1981. 🏆🏆🏆\n\n23/11: Libertadores, 2 a 0 no Cobreloa\n06/12: Carioca, 2 a 1 no Vasco\n13/12: Mundial, 3 a 0 no Liverpool\n\nAlgum time de hoje faria isso? 👇\nManda para quem viu o Zico jogar.\n\n📷 Wikimedia Commons, imagens editadas: Taça: Humates1996 (CC BY-SA 4.0); Maracanã: Rodrigo S. Camargo (domínio público); Torcida: Ivan Hernández (CC BY 2.0). Vídeo sob licença CC BY-SA 4.0.\n\n#Flamengo #Zico #Mundial1981",
    "status": "pendente",
    "media_id": ""
   }
