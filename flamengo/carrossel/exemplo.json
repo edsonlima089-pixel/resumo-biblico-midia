@@ -1,0 +1,58 @@
+[
+ {
+  "foto": "taca.jpg",
+  "zoom": 125,
+  "pos": "52% 20%",
+  "altura": 1010,
+  "filtro": "brightness(1.02) contrast(1.06)",
+  "selo": "Lima, 23 de novembro de 2019",
+  "titulo": "ESTA TAÇA<br>ESTAVA <i>PERDIDA</i>",
+  "tamanho": 158,
+  "texto": "Faltavam 2 minutos para os 90. E aí o Flamengo fez isto.",
+  "gancho": "Arrasta para reviver",
+  "credito": "Foto: Humates1996 / Wikimedia Commons, CC BY-SA 4.0 (editada)"
+ },
+ {
+  "foto": "lima.jpg",
+  "zoom": 110,
+  "pos": "50% 45%",
+  "altura": 900,
+  "filtro": "contrast(1.08) saturate(1.15)",
+  "selo": "14 minutos do 1º tempo",
+  "titulo": "GOL DO <i>RIVER</i>",
+  "texto": "Borré abre o placar. E do outro lado estava o atual campeão da América.",
+  "gancho": "O relógio vira inimigo",
+  "credito": "Foto: angelprokill / Wikimedia Commons, CC BY-SA 4.0 (editada)",
+  "placar": {
+   "esq": "FLAMENGO",
+   "num": "0 x 1",
+   "dir": "RIVER",
+   "pct": 15,
+   "rotulo": "14'"
+  }
+ },
+ {
+  "foto": "torc.jpg",
+  "zoom": 165,
+  "pos": "48% 62%",
+  "altura": 840,
+  "filtro": "contrast(1.1) saturate(1.15)",
+  "selo": "43 do 2º tempo",
+  "titulo": "<i>GABIGOL</i><br>EMPATA",
+  "texto": "Bruno Henrique acha Arrascaeta. Arrascaeta cruza rasteiro. Gabigol, livre, empurra para a rede.",
+  "gancho": "Não pisca agora",
+  "credito": "Foto ilustrativa: Ivan Hernández / Wikimedia Commons, CC BY 2.0 (editada)"
+ },
+ {
+  "foto": "mara.jpg",
+  "zoom": 330,
+  "pos": "48% 50%",
+  "altura": 850,
+  "filtro": "contrast(1.05)",
+  "selo": "Exemplo com o Maracanã",
+  "titulo": "ONDE VOCÊ<br><i>ESTAVA?</i>",
+  "texto": "Conta nos comentários e manda para quem viu o jogo com você.",
+  "gancho": null,
+  "credito": "Foto ilustrativa: Rodrigo S. Camargo / Wikimedia Commons, domínio público (editada)"
+ }
+]
