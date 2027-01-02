@@ -1,0 +1,104 @@
+[
+ {
+  "foto": "taca.jpg",
+  "zoom": 150,
+  "pos": "54% 17%",
+  "altura": 960,
+  "filtro": "brightness(1.02) contrast(1.06)",
+  "selo": "Quiz das finais de Libertadores",
+  "titulo": "9 GOLS.<br>SÓ <i>3 NOMES</i>",
+  "tamanho": 158,
+  "texto": "Em 5 finais, só três jogadores fizeram gol pelo Flamengo. Você acerta os três?",
+  "gancho": "Valendo",
+  "credito": "Foto: Humates1996 / Wikimedia Commons, CC BY-SA 4.0 (editada)"
+ },
+ {
+  "foto": null,
+  "camisa": "10",
+  "selo": "Nome 1 de 3",
+  "titulo": "QUEM É O <i>10</i>?",
+  "texto": "Pista: em 1981, fez 4 gols na decisão contra o Cobreloa. Dois no Rio e dois em Montevidéu.",
+  "gancho": "Pensou? Arrasta"
+ },
+ {
+  "foto": "mara.jpg",
+  "zoom": 330,
+  "pos": "46% 50%",
+  "altura": 850,
+  "filtro": "contrast(1.08) saturate(1.1)",
+  "selo": "Resposta 1",
+  "titulo": "<i>ZICO</i> FEZ TODOS",
+  "texto": "O Flamengo marcou 4 gols na decisão de 1981. Os 4 foram do Galinho.",
+  "arte": "<div class='jg'><div>Maracanã<b>2 x 1</b>2 de Zico</div><div>Santiago<b>0 x 1</b>sem gol do Fla</div><div>Montevidéu<b>2 x 0</b>2 de Zico</div></div>",
+  "gancho": "Alguém empatou com ele",
+  "credito": "Foto ilustrativa: Rodrigo S. Camargo / Wikimedia Commons, domínio público (editada)"
+ },
+ {
+  "foto": null,
+  "camisa": "9",
+  "selo": "Nome 2 de 3",
+  "titulo": "QUEM É O <i>9</i>?",
+  "texto": "Pista: marcou em três finais diferentes. 2019, 2021 e 2022.",
+  "gancho": "Essa é fácil"
+ },
+ {
+  "foto": "lima.jpg",
+  "zoom": 120,
+  "pos": "40% 44%",
+  "altura": 850,
+  "filtro": "brightness(1.35) contrast(1.1) saturate(1.15)",
+  "selo": "Resposta 2",
+  "titulo": "<i>GABIGOL</i>,<br>CLARO",
+  "texto": "Também são 4 gols em finais. E todos os do Flamengo nas três.",
+  "arte": "<div class='jg'><div>River, 2019<b>2 GOLS</b>virada e título</div><div>Palmeiras, 2021<b>1 GOL</b>o vice doeu</div><div>Athletico, 2022<b>1 GOL</b>título</div></div>",
+  "gancho": "Agora a conta fica estranha",
+  "credito": "Foto: final de 2019 em Lima, angelprokill / Wikimedia Commons, CC BY-SA 4.0 (editada)"
+ },
+ {
+  "foto": null,
+  "selo": "De 1981 até novembro de 2025",
+  "titulo": "44 ANOS,<br><i>SÓ OS DOIS</i>",
+  "texto": "Ninguém mais tinha feito gol pelo Flamengo em final de Libertadores. Até aparecer um zagueiro.",
+  "arte": "<div class='bl'><div><b>Zico</b><u></u><u></u><u></u><u></u><em>4</em></div><div><b>Gabigol</b><u></u><u></u><u></u><u></u><em>4</em></div><div><b>? ? ?</b><u class='v'></u></div></div>",
+  "gancho": "Quem foi?"
+ },
+ {
+  "foto": null,
+  "camisa": "13",
+  "selo": "Nome 3 de 3",
+  "titulo": "QUEM É O <i>13</i>?",
+  "texto": "Pista: ele já tinha feito gol em outra final de Libertadores, 14 anos antes, pelo Santos.",
+  "gancho": "Última chance"
+ },
+ {
+  "foto": "lima.jpg",
+  "zoom": 175,
+  "pos": "85% 56%",
+  "altura": 860,
+  "filtro": "brightness(1.4) contrast(1.1) saturate(1.15)",
+  "selo": "Lima, 29 de novembro de 2025",
+  "titulo": "<i>DANILO</i>,<br>DE CABEÇA",
+  "texto": "Escanteio do Arrascaeta, gol do zagueiro e 1 a 0 no Palmeiras. Foi a quarta Libertadores do Flamengo.",
+  "gancho": "Falta a sua nota",
+  "credito": "Foto: mesmo estádio, na final de 2019. angelprokill / Wikimedia Commons, CC BY-SA 4.0 (editada)",
+  "placar": {
+   "esq": "FLAMENGO",
+   "num": "1 x 0",
+   "dir": "PALMEIRAS",
+   "pct": 73,
+   "rotulo": "21' do 2º T"
+  }
+ },
+ {
+  "foto": "torc.jpg",
+  "zoom": 165,
+  "pos": "50% 55%",
+  "altura": 850,
+  "filtro": "contrast(1.1) saturate(1.15)",
+  "selo": "Comenta de 0 a 3",
+  "titulo": "QUEM SERÁ O<br><i>4º NOME</i>?",
+  "texto": "Conta quantos você acertou e quem faz o próximo gol em final. Manda para quem diz que sabe tudo de Flamengo.",
+  "gancho": null,
+  "credito": "Foto ilustrativa: Ivan Hernández / Wikimedia Commons, CC BY 2.0 (editada)"
+ }
+]

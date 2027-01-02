@@ -6,6 +6,8 @@ pos (background-position), altura (px da foto, 700 a 1010), filtro (CSS),
 selo, titulo (HTML; <i> = amarelo), tamanho (fonte do titulo, 124 ou 158),
 texto, gancho (null no ultimo), credito, placar opcional
 {"esq","num","dir","pct","rotulo"}.
+Opcionais: "camisa": numero -> camisa desenhada de costas, no lugar da foto;
+"arte": HTML livre (ex.: tabela .jg, bolas .bl) entre o topo e o titulo.
 """
 import json,os,sys
 from playwright.sync_api import sync_playwright
@@ -26,7 +28,14 @@ p{font:500 37px/1.38 Inter;color:#f3eeee;margin-top:24px;max-width:930px;text-wr
 .pl{background:#0b0909e8;font:400 40px Anton;padding:8px 20px;white-space:nowrap}.pl b{font-weight:400;color:#ffc42e;margin:0 14px}
 .tb{flex:1;height:10px;background:#fff5;position:relative}.tb u{position:absolute;left:0;top:0;bottom:0;background:#ffc42e}
 .m{font:400 46px Anton;color:#ffc42e;text-shadow:0 2px 8px #000}
-.gl{position:absolute;inset:0;background:radial-gradient(circle at 50% 32%,#6b0a10 0,#26080a 42%,#0b0909 68%)}'''
+.gl{position:absolute;inset:0;background:radial-gradient(circle at 50% 32%,#6b0a10 0,#26080a 42%,#0b0909 68%)}
+.cam{position:absolute;left:200px;top:120px}
+.jg{position:absolute;left:64px;right:64px;top:130px;display:flex;gap:16px}.jg div{flex:1;background:#0b0909e6;padding:16px 20px;font:600 27px Inter;color:#e6dede}.jg b{display:block;font:400 62px/1.15 Anton;color:#ffc42e}
+.bl{position:absolute;left:64px;right:64px;top:170px}.bl div{display:flex;align-items:center;gap:20px;margin-bottom:44px}.bl b{font:400 60px Anton;width:290px;text-transform:uppercase}.bl u{width:96px;height:96px;border-radius:50%;background:#ffc42e;box-shadow:0 8px 30px #0009}.bl u.v{background:none;border:6px dashed #ffffff80;box-shadow:none}.bl em{font:400 76px Anton;font-style:normal;color:#ffc42e;margin-left:12px}'''
+def camisa(n):
+  c='M250 30 Q340 74 430 30 L520 66 L668 196 L582 318 L514 262 L520 700 Q340 734 160 700 L166 262 L98 318 L12 196 L160 66 Z'
+  f=''.join(f'<rect x="0" y="{y}" width="680" height="62" fill="#c8101b"/>' for y in range(20,760,124))
+  return f'''<svg class="cam" width="680" height="730" viewBox="0 0 680 740"><defs><clipPath id="c"><path d="{c}"/></clipPath><linearGradient id="g"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity=".09"/><stop offset=".65" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></linearGradient></defs><g clip-path="url(#c)"><rect width="680" height="760" fill="#17100f"/>{f}<rect width="680" height="760" fill="url(#g)"/><path d="M166 262 Q190 420 172 700M514 262 Q490 420 508 700" stroke="#0006" stroke-width="10" fill="none"/></g><path d="{c}" fill="none" stroke="#ffffff38" stroke-width="3"/><path d="M250 30 Q340 74 430 30" fill="none" stroke="#fff" stroke-width="9"/><text x="340" y="196" text-anchor="middle" font-family="Anton" font-size="84" fill="#fff" stroke="#0b0909" stroke-width="10" paint-order="stroke" letter-spacing="10">? ? ?</text><text x="340" y="520" text-anchor="middle" font-family="Anton" font-size="320" fill="#fff" stroke="#0b0909" stroke-width="16" paint-order="stroke">{n}</text></svg>'''
 AR='<svg width="64" height="28" viewBox="0 0 64 28" fill="none" stroke="#ffc42e" stroke-width="5"><path d="M0 14h58M46 3l12 11-12 11"/></svg>'
 rot,fotos,out=sys.argv[1:4]
 S=json.load(open(rot,encoding='utf-8'));N=len(S);os.makedirs(out,exist_ok=True)
@@ -38,6 +47,8 @@ with sync_playwright() as p:
       h=s.get('altura',850)
       ph=f'<div class="ph" style="height:{h}px;background-image:url(\'file://{f}\');background-size:{s.get("zoom",100)}% auto;background-position:{s.get("pos","50% 50%")};filter:{s.get("filtro","none")}"></div><div class="sh" style="height:{h+2}px"></div>'
     else: ph='<div class="gl"></div>'
+    if s.get('camisa'): ph+=camisa(s['camisa'])
+    ph+=s.get('arte','')
     c=s.get('placar');sc=''
     if c: sc=f'<div class="sc"><div class="pl">{c["esq"]}<b>{c["num"]}</b>{c["dir"]}</div><div class="tb"><u style="width:{c["pct"]}%"></u></div><div class="m">{c["rotulo"]}</div></div>'
     g=s.get('gancho');nx=f'{g}{AR}' if g else 'Siga @flamengoemalta'
