@@ -141,7 +141,7 @@
    "id": "car-tresnomes",
    "tipo": "carrossel",
    "tema": "9 gols, só 3 nomes (finais de Libertadores)",
-   "publicar_em": "2027-01-02 15:06:00-03:00",
+   "publicar_em": "2027-01-02T15:08:03-03:00",
    "image_urls": [
     "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-20270102-1/1.jpg",
     "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-20270102-1/2.jpg",
@@ -154,8 +154,8 @@
     "https://raw.githubusercontent.com/edsonlima089-pixel/resumo-biblico-midia/fla-20270102-1/9.jpg"
    ],
    "legenda": "O Flamengo jogou 5 finais de Libertadores e fez 9 gols. Só três jogadores marcaram. 🔴⚫\n\nAs pistas são os números das camisas: 10, 9 e 13. Arrasta e vai respondendo antes de ver.\n\nQuantos você acertou: 0, 1, 2 ou 3? E quem será o quarto nome da lista? 👇\nManda para aquele amigo que diz que sabe tudo de Flamengo.\n\nObs.: contamos 1981 como uma final, decidida em três jogos.\n\n📷 Imagens editadas: Taça: Humates1996 (CC BY-SA 4.0); Final de 2019 em Lima: angelprokill (CC BY-SA 4.0); Torcida, ilustrativa: Ivan Hernández (CC BY 2.0); Maracanã, ilustrativa: Rodrigo S. Camargo (domínio público), via Wikimedia Commons. Carrossel sob licença CC BY-SA 4.0.\n\n#Flamengo #Libertadores #QuizFlamengo #NaçãoRubroNegra",
-   "status": "pendente",
-   "media_id": ""
+   "status": "publicado",
+   "media_id": "17890814277626572"
   }
  ]
 }
